@@ -5,11 +5,11 @@ on:
     types: [opened, synchronize]
     paths:
       - "deb-get"
-  workflow_dispatch:
+  workflow_dispatch: null
 
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
